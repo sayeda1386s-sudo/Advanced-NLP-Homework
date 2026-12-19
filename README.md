@@ -53,6 +53,43 @@ The dataset contains news articles from four categories:
 3. Install the required libraries if necessary.
 4. Run the notebook cells in order.
 
+---
+
+# Transformer-Based AG News Classification
+
+## Project Overview
+This project implements a pretrained Transformer model for news classification using the AG News dataset.
+
+## Model
+- Model: DistilBERT (`distilbert-base-uncased`)
+- Number of classes: 4
+- Training epochs: 2
+- Batch size: 32
+- Maximum sequence length: 128
+
+## Dataset
+- Training samples: 120,000
+- Testing samples: 7,600
+- Categories: World, Sports, Business, Sci/Tech
+
+## Results
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 94.47% |
+| Precision | 94.49% |
+| Recall | 94.47% |
+| F1-score | 94.48% |
+
+## Technologies
+Python, PyTorch, Hugging Face Transformers, Pandas, NumPy, Scikit-learn, Google Colab.
+
+## Notebook
+`Transformer_AG_News_DistilBERT.ipynb`
+
+## Conclusion
+The fine-tuned DistilBERT model achieved 94.47% accuracy on the AG News test dataset.
+
 ### Conclusion
 This project demonstrates a practical NLP workflow, from raw text preprocessing to numerical representation and word embedding analysis.
 
